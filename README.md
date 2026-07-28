@@ -1,4 +1,4 @@
-# Support Ticket Classification and Prioritization System
+# FUTURE_ML_02 - Support Ticket Classification and Prioritization System
 
 ## Project Overview
 
@@ -123,7 +123,17 @@ pip install -r requirements.txt
    - Train the Logistic Regression classification model.
    - Evaluate the model performance.
    - Generate ticket priority assignments.
+   
+## Conclusion
 
+This project demonstrates how Natural Language Processing and Machine Learning can be used to automate support ticket classification and prioritization. By applying text preprocessing, TF-IDF feature extraction, and Logistic Regression, the system can efficiently categorize tickets and assist in identifying priority levels. This approach helps improve support workflow efficiency and provides a scalable solution for handling large volumes of customer requests.
+
+## Author
+
+### **Tanya Balu**<br>
+BE Computer Science <br>
+
+This project was completed as part of the Machine Learning Internship at Future Interns. The task involved building a Machine Learning-based Support Ticket Classification and Prioritization System using Natural Language Processing techniques to categorize support tickets and assign priority levels automatically.
 
  
 
